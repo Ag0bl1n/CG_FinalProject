@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\src\camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\src\opengl_context.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\include\camera.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\include\opengl_context.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\include\utils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{AFF243E7-9954-3C04-A1D2-5F0BAFF540AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{96323770-0CB1-31B8-AA39-D3B1F82CFB5A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

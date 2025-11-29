@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\context.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\input.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\monitor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\vulkan.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\window.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\win32_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\win32_joystick.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\win32_monitor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\win32_time.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\win32_thread.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\win32_window.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\wgl_context.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\egl_context.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\osmesa_context.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\include\GLFW\glfw3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\include\GLFW\glfw3native.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\internal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\mappings.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\win32_platform.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\win32_joystick.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\wgl_context.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\egl_context.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\osmesa_context.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\HowardLin\Downloads\hw1_113550011\build\extern\glfw\src\glfw_config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\Users\HowardLin\Downloads\hw1_113550011\build\extern\glfw\src\glfw.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{AFF243E7-9954-3C04-A1D2-5F0BAFF540AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{96323770-0CB1-31B8-AA39-D3B1F82CFB5A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

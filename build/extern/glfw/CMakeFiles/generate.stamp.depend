@@ -1,0 +1,16 @@
+# CMake generation dependency list for this directory.
+C:/Users/HowardLin/Downloads/hw1_113550011/hw1_113550011/extern/glfw/CMake/glfw3.pc.in
+C:/Users/HowardLin/Downloads/hw1_113550011/hw1_113550011/extern/glfw/CMake/glfw3Config.cmake.in
+C:/Users/HowardLin/Downloads/hw1_113550011/hw1_113550011/extern/glfw/CMakeLists.txt
+C:/mingw64/share/cmake-3.31/Modules/BasicConfigVersion-SameMajorVersion.cmake.in
+C:/mingw64/share/cmake-3.31/Modules/CMakeDependentOption.cmake
+C:/mingw64/share/cmake-3.31/Modules/CMakePackageConfigHelpers.cmake
+C:/mingw64/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake
+C:/mingw64/share/cmake-3.31/Modules/CheckIncludeFile.cmake
+C:/mingw64/share/cmake-3.31/Modules/CheckLibraryExists.cmake
+C:/mingw64/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake
+C:/mingw64/share/cmake-3.31/Modules/FindPackageMessage.cmake
+C:/mingw64/share/cmake-3.31/Modules/FindThreads.cmake
+C:/mingw64/share/cmake-3.31/Modules/GNUInstallDirs.cmake
+C:/mingw64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake
+C:/mingw64/share/cmake-3.31/Modules/WriteBasicConfigVersionFile.cmake

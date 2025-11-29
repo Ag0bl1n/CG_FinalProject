@@ -1,0 +1,10 @@
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/src/CMakeFiles/HW1.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/src/CMakeFiles/ALL_BUILD.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/extern/glad/CMakeFiles/ALL_BUILD.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/extern/glfw/CMakeFiles/ALL_BUILD.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/extern/glfw/src/CMakeFiles/glfw.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/extern/glfw/src/CMakeFiles/update_mappings.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/extern/glm/CMakeFiles/ALL_BUILD.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/extern/glm/glm/CMakeFiles/glm_shared.dir

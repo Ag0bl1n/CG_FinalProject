@@ -1,0 +1,10 @@
+^C:\USERS\HOWARDLIN\DOWNLOADS\HW1_113550011\BUILD\CMAKEFILES\F24E05E51DC30A2EB789BF1B902EDCCD\GENERATE.STAMP.RULE
+setlocal
+C:\mingw64\bin\cmake.exe -SC:/Users/HowardLin/Downloads/hw1_113550011/hw1_113550011 -BC:/Users/HowardLin/Downloads/hw1_113550011/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/HowardLin/Downloads/hw1_113550011/build/CG2021.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

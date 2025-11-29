@@ -1,0 +1,25 @@
+# CMake generation dependency list for this directory.
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/3.31.5/CMakeCCompiler.cmake
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/3.31.5/CMakeRCCompiler.cmake
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/3.31.5/CMakeSystem.cmake
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/_CMakeLTOTest-C/src/CMakeLists.txt
+C:/mingw64/share/cmake-3.31/Modules/CMakeCInformation.cmake
+C:/mingw64/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake
+C:/mingw64/share/cmake-3.31/Modules/CMakeGenericSystem.cmake
+C:/mingw64/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake
+C:/mingw64/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake
+C:/mingw64/share/cmake-3.31/Modules/CMakeRCInformation.cmake
+C:/mingw64/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake
+C:/mingw64/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake
+C:/mingw64/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+C:/mingw64/share/cmake-3.31/Modules/Compiler/MSVC-C.cmake
+C:/mingw64/share/cmake-3.31/Modules/Compiler/MSVC.cmake
+C:/mingw64/share/cmake-3.31/Modules/Internal/CMakeCLinkerInformation.cmake
+C:/mingw64/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake
+C:/mingw64/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC-C.cmake
+C:/mingw64/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC.cmake
+C:/mingw64/share/cmake-3.31/Modules/Platform/Windows-Initialize.cmake
+C:/mingw64/share/cmake-3.31/Modules/Platform/Windows-MSVC-C.cmake
+C:/mingw64/share/cmake-3.31/Modules/Platform/Windows-MSVC.cmake
+C:/mingw64/share/cmake-3.31/Modules/Platform/Windows.cmake
+C:/mingw64/share/cmake-3.31/Modules/Platform/WindowsPaths.cmake

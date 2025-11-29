@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\HowardLin\Downloads\hw1_113550011\build\CMakeFiles\89d0b4a87b611f9903f596a1adfa6fa1\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Users\HowardLin\Downloads\hw1_113550011\hw1_113550011\extern\glfw\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Users\HowardLin\Downloads\hw1_113550011\build\extern\glfw\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C996DBEC-C361-3464-9977-04E96F30A853}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{AFF243E7-9954-3C04-A1D2-5F0BAFF540AA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

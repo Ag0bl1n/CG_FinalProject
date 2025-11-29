@@ -1,0 +1,4 @@
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/foo.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/boo.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/ALL_BUILD.dir
+C:/Users/HowardLin/Downloads/hw1_113550011/build/CMakeFiles/_CMakeLTOTest-C/bin/CMakeFiles/ZERO_CHECK.dir
